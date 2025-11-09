@@ -4,7 +4,7 @@ A simple command-line tool to download YouTube videos directly from your termina
 
 ## What It Is
 
-A lightweight Python script that downloads YouTube videos to your Downloads folder. It automatically installs dependencies and downloads videos at 720p quality (or best available).
+A lightweight Python script that downloads YouTube videos to your Downloads folder. It automatically installs dependencies and downloads videos at 1440p quality (or best available).
 
 ## How It Works
 

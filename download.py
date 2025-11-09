@@ -36,7 +36,7 @@ def download_video(url, output_path=None):
 
     ydl_opts = {
         "outtmpl": output_path,
-        "format": "best[height<=720]/best",  # Download best quality up to 720p
+        "format": "best[height<=1440]/best",  # Download best quality up to 1440p
     }
 
     try:
